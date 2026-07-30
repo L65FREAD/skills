@@ -1,10 +1,6 @@
 # skills
 
-My agent skills. Installable with the [`skills`](https://github.com/vercel-labs/skills) CLI.
-
-```bash
-npx skills add L65FREAD/skills@clean-comments
-```
+Crap I couldn't find online, install with [`skills`](https://github.com/vercel-labs/skills) CLI.
 
 Add `-g` to install globally (user-level, all projects) instead of into the current repo, and `-y` to skip the confirmation prompt.
 
